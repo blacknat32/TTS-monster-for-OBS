@@ -1,5 +1,5 @@
 asgiref==3.12.1
-Django==6.1.2
+Django==6.1.4
 imageio-ffmpeg==0.7.0
 obsws-python==1.8.0
 python-dotenv==1.2.4
